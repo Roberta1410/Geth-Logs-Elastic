@@ -1,0 +1,21 @@
+{
+  "geth-log-parsing": {
+    "description": "Parses Geth PoA logs into structured fields",
+    "processors": [
+      {
+        "grok": {
+          "field": "message",
+          "patterns": [
+            """%{WORD:log.level} \[%{MONTHNUM:month}-%{MONTHDAY:day}\|%{TIME:time}\] %{GREEDYDATA:log.event}"""
+          ]
+        }
+      },
+      {
+        "set": {
+          "field": "node.engine",
+          "value": "geth-v1.13.14"
+        }
+      }
+    ]
+  }
+}

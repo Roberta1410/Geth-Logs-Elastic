@@ -1,0 +1,11 @@
+[Unit]
+Description=Geth Node
+After=network.target
+
+[Service]
+Restart=always
+RestartSec=5
+ExecStart=/opt/start.sh
+
+[Install]
+WantedBy=multi-user.target

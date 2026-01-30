@@ -1,0 +1,15 @@
+[Eth]
+NetworkId = 12345
+SyncMode = "full"
+NoPruning = false
+
+[Eth.Miner]
+GasFloor = 8000000
+GasCeil = 8000000
+Etherbase = "0x6b8AD7466DEebcA2CC731e3A351C60A2aBBB120E"
+
+[Node]
+DataDir = "/var/clique"
+HTTPHost = "127.0.0.1"
+HTTPPort = 8545
+HTTPModules = ["eth", "net", "web3", "miner", "clique"]
